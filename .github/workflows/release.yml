@@ -18,7 +18,7 @@ jobs:
           mkdir -p dist && cp build/casio-2000s-midi-bridge build/midimon build/usbdesc dist/
           tar -C dist -czf "build/casio-2000s-midi-bridge-cli-${GITHUB_REF_NAME#v}.tar.gz" .
       - name: Create GitHub release
-        uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2
+        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
         with:
           files: |
             build/Casio-2000s-MIDI-Bridge-*.zip
